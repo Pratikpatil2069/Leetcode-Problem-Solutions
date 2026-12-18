@@ -264,6 +264,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1686-stone-game-vi](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1686-stone-game-vi/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1710-maximum-units-on-a-truck/) | Easy |
+| [1727-largest-submatrix-with-rearrangements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1733-minimum-number-of-people-to-teach](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1733-minimum-number-of-people-to-teach/) | Medium |
 | [1734-decode-xored-permutation](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1734-decode-xored-permutation/) | Medium |
 | [1792-maximum-average-pass-ratio](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1792-maximum-average-pass-ratio/) | Medium |
@@ -476,6 +477,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [1686-stone-game-vi](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1686-stone-game-vi/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1710-maximum-units-on-a-truck/) | Easy |
+| [1727-largest-submatrix-with-rearrangements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1733-minimum-number-of-people-to-teach](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1733-minimum-number-of-people-to-teach/) | Medium |
 | [1753-maximum-score-from-removing-stones](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1753-maximum-score-from-removing-stones/) | Medium |
 | [1792-maximum-average-pass-ratio](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1792-maximum-average-pass-ratio/) | Medium |
@@ -542,6 +544,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1686-stone-game-vi](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1686-stone-game-vi/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1710-maximum-units-on-a-truck/) | Easy |
+| [1727-largest-submatrix-with-rearrangements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
@@ -573,6 +576,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [0240-search-a-2d-matrix-ii](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0861-score-after-flipping-matrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/0994-rotting-oranges/) | Medium |
+| [1727-largest-submatrix-with-rearrangements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1861-rotating-the-box](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1861-rotating-the-box/) | Medium |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |

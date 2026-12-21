@@ -312,6 +312,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3315-construct-the-minimum-bitwise-array-ii/) | Medium |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
 | [3484-design-spreadsheet](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3484-design-spreadsheet/) | Medium |
+| [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3638-maximum-balanced-shipments](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3638-maximum-balanced-shipments/) | Medium |
 | [3668-restore-finishing-order](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3668-restore-finishing-order/) | Easy |
 ## Hash Table
@@ -566,6 +567,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3074-apple-redistribution-into-boxes](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -586,6 +588,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [2679-sum-in-a-matrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2679-sum-in-a-matrix/) | Medium |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
 | [3484-design-spreadsheet](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3484-design-spreadsheet/) | Medium |
+| [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |

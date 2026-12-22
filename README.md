@@ -316,6 +316,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3638-maximum-balanced-shipments](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3638-maximum-balanced-shipments/) | Medium |
 | [3668-restore-finishing-order](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3668-restore-finishing-order/) | Easy |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -510,6 +511,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3638-maximum-balanced-shipments](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3638-maximum-balanced-shipments/) | Medium |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -571,6 +573,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |

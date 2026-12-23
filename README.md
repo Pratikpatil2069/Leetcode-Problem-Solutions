@@ -298,6 +298,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2506-count-pairs-of-similar-strings](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2506-count-pairs-of-similar-strings/) | Easy |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2517-maximum-tastiness-of-candy-basket/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
@@ -501,6 +502,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2517-maximum-tastiness-of-candy-basket/) | Medium |
 | [2566-maximum-difference-by-remapping-a-digit](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2566-maximum-difference-by-remapping-a-digit/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
@@ -564,6 +566,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2517-maximum-tastiness-of-candy-basket/) | Medium |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 | [2679-sum-in-a-matrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2679-sum-in-a-matrix/) | Medium |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
@@ -610,6 +613,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1237-find-positive-integer-solution-for-a-given-equation/) | Medium |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2358-maximum-number-of-groups-entering-a-competition/) | Medium |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2517-maximum-tastiness-of-candy-basket/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |

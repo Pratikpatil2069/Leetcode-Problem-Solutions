@@ -4,10 +4,12 @@ class Solution {
         for(int i=0;i<firstList.length;i++){
             int min=firstList[i][0];
             int max=firstList[i][1];
-            for(int j=0;j<secondList.length;j++){
+            int ind=0;
+            for(int j=ind;j<secondList.length;j++){
                 if(max<secondList[j][0]){
                     break;
                 }else if(min>secondList[j][1]){
+                    ind=i+1;
                     continue;
                 }else{
                     int arr[]=new int[2];

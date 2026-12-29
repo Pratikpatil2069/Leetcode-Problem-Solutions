@@ -329,6 +329,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3668-restore-finishing-order](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3668-restore-finishing-order/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3904-smallest-stable-index-ii](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -658,6 +659,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
+| [3904-smallest-stable-index-ii](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |

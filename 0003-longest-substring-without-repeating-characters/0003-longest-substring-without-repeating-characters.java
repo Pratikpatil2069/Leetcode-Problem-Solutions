@@ -9,7 +9,7 @@ class Solution {
 
             if(map.containsKey(ch) && map.get(ch) >= lastInd){
                 max = Math.max(max, i - lastInd);
-                lastInd = map.get(ch) + 1;   // corrected
+                lastInd = map.get(ch) + 1;   
             }
 
             map.put(ch, i);

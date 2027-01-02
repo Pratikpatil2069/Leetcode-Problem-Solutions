@@ -36,6 +36,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [2375-construct-smallest-number-from-di-string](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+| [3523-make-array-non-decreasing](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3638-maximum-balanced-shipments](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3638-maximum-balanced-shipments/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -330,6 +331,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3315-construct-the-minimum-bitwise-array-ii/) | Medium |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
 | [3484-design-spreadsheet](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3484-design-spreadsheet/) | Medium |
+| [3523-make-array-non-decreasing](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3638-maximum-balanced-shipments](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3638-maximum-balanced-shipments/) | Medium |
 | [3668-restore-finishing-order](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3668-restore-finishing-order/) | Easy |
@@ -408,6 +410,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+| [3523-make-array-non-decreasing](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3638-maximum-balanced-shipments](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3638-maximum-balanced-shipments/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -540,6 +543,7 @@ The Leetcode Problems Solutions Which are solve By me.
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
+| [3523-make-array-non-decreasing](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3638-maximum-balanced-shipments](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3638-maximum-balanced-shipments/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Pratikpatil2069/Leetcode-Problem-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
